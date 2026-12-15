@@ -1,0 +1,209 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Infrastructure\\HotelBooking.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Application\\HotelBooking.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Application\\HotelBooking.Application.csproj",
+        "projectName": "HotelBooking.Application",
+        "projectPath": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Application\\HotelBooking.Application.csproj",
+        "packagesPath": "C:\\Users\\anushka.jain\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\anushka.jain\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Domain\\HotelBooking.Domain.csproj": {
+                "projectPath": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Domain\\HotelBooking.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Domain\\HotelBooking.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Domain\\HotelBooking.Domain.csproj",
+        "projectName": "HotelBooking.Domain",
+        "projectPath": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Domain\\HotelBooking.Domain.csproj",
+        "packagesPath": "C:\\Users\\anushka.jain\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\anushka.jain\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Infrastructure\\HotelBooking.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Infrastructure\\HotelBooking.Infrastructure.csproj",
+        "projectName": "HotelBooking.Infrastructure",
+        "projectPath": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Infrastructure\\HotelBooking.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\anushka.jain\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\anushka.jain\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Application\\HotelBooking.Application.csproj": {
+                "projectPath": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Application\\HotelBooking.Application.csproj"
+              },
+              "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Domain\\HotelBooking.Domain.csproj": {
+                "projectPath": "C:\\Users\\anushka.jain\\HotelReservationSystem\\src\\HotelBooking.Domain\\HotelBooking.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

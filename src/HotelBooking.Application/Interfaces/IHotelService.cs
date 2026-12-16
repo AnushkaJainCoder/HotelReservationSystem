@@ -5,4 +5,7 @@ public interface IHotelService {
 
     Task<HotelResponseDto> CreateHotelAsync(
         CreateHotelDto request);
+
+    Task<List<HotelResponseDto>> GetAllHotelsAsync();
+    Task<HotelResponseDto?> GetHotelById(Guid Id);
 }

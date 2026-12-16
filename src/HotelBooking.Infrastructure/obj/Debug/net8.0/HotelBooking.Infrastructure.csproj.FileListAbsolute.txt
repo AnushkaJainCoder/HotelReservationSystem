@@ -17,3 +17,4 @@ C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Infrastructure\obj
 C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Infrastructure\obj\Debug\net8.0\ref\HotelBooking.Infrastructure.dll
 C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Infrastructure\bin\Debug\net8.0\HotelBooking.Infrastructure.runtimeconfig.json
 C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.genruntimeconfig.cache
+C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.sourcelink.json

@@ -13,3 +13,4 @@ C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Application\obj\De
 C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Application\obj\Debug\net8.0\refint\HotelBooking.Application.dll
 C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Application\obj\Debug\net8.0\HotelBooking.Application.pdb
 C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Application\obj\Debug\net8.0\ref\HotelBooking.Application.dll
+C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Application\obj\Debug\net8.0\HotelBooking.Application.sourcelink.json

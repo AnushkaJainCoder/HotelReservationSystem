@@ -9,3 +9,4 @@ C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Domain\bin\Debug\n
 C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Domain\bin\Debug\net8.0\HotelBooking.Domain.dll
 C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Domain\bin\Debug\net8.0\HotelBooking.Domain.pdb
 C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Domain\obj\Debug\net8.0\ref\HotelBooking.Domain.dll
+C:\Users\anushka.jain\HotelReservationSystem\src\HotelBooking.Domain\obj\Debug\net8.0\HotelBooking.Domain.sourcelink.json

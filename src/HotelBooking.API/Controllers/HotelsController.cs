@@ -37,5 +37,26 @@ public class HotelController : ControllerBase {
         }     
         return Ok(hotel);
     }
-    
+
+    [HttpPut("{id:guid}")]
+    public async Task<ActionResult> UpdateHotelById(Guid id, [FromBody] UpdateHotelDto request){
+       var hotel = await  _hotelservice.UpdateHotelById(id, request);
+
+       if(!hotel ){
+        return NotFound();
+       }
+
+       return NoContent();
+    }
+
+    [HttpDelete("{id:guid}")]
+    public async  Task<ActionResult> DeleteHotelById(Guid id){
+        var hotel = await _hotelservice.DeleteHotelById(id);
+        if(!hotel){
+            return NotFound();
+        }
+        return NoContent();
+    }
+
+
 }

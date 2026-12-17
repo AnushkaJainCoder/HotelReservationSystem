@@ -8,4 +8,6 @@ public interface IHotelService {
 
     Task<List<HotelResponseDto>> GetAllHotelsAsync();
     Task<HotelResponseDto?> GetHotelById(Guid Id);
+    Task<bool> UpdateHotelById(Guid id, UpdateHotelDto request);
+    Task<bool> DeleteHotelById(Guid id);
 }

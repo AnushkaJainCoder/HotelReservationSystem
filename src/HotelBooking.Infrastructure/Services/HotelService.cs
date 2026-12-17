@@ -58,8 +58,34 @@ public class HotelService: IHotelService{
             Address = h.Address,
                 Description = h.Description
         }).FirstOrDefaultAsync();
-
        
         return hotel;
+    }
+
+    public async Task<bool> UpdateHotelById(Guid id, UpdateHotelDto request){
+        var hotel = await _context.Hotels.FindAsync(id);
+        if(hotel == null){
+            return false;
+        }
+       
+        hotel.Name = request.Name;
+        hotel.Description = request.Description;
+        hotel.Address = request.Address;
+        hotel.City = request.City;
+
+        await _context.SaveChangesAsync();
+        return true;
+
+    }
+
+    public async Task<bool> DeleteHotelById(Guid id){
+        var hotel = await _context.Hotels.FindAsync(id);
+        if(hotel == null){
+            return false;
+        }
+        _context.Hotels.Remove(hotel);
+        await _context.SaveChangesAsync();
+        return true;
+
     }
 }
